@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/speech-analytics-call-center",
+    "description": "Speech Analytics for Call Centers: From Call Recordings to Automated QA Without a Six-Figure Platform",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "speech",
+        "analytics",
+        "call",
+        "center"
+    ],
+    "homepage": "https://vicistack.com/blog/speech-analytics-call-center/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\SpeechAnalyticsCallCenter\\": "src/"
+        }
+    }
+}
